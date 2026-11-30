@@ -8,7 +8,7 @@
 
 ### 从史料到 1,851 条记录
 
-1. **底本。** 主体材料取自《明实录》《清实录》的电子转录。GitHub 底本固定在 `garychowcmu/daizhigev20` 的 `4a6d6f2088825f132521d848c2ea86cf9c9a7620` 提交。《清太宗文皇帝实录》另用中文维基文库 65 个固定修订页面，每页保存题名、修订号和全文。补查材料包括《崇祯实录》《清太祖武皇帝实录》及太祖实录康熙本的转录快照。27 份书目或版本快照均附 SHA-256 和逐书覆盖表。[固定底本目录](https://github.com/garychowcmu/daizhigev20/tree/4a6d6f2088825f132521d848c2ea86cf9c9a7620/史藏/别史) · [维基文库修订快照](tribute_program/raw/qing_taizong_pages.json) · [逐书覆盖](tribute_program/output/source_coverage.csv)
+1. **底本。** 主体材料取自《明实录》《清实录》的电子转录。GitHub 底本固定在 `garychowcmu/daizhigev20` 的 `4a6d6f2088825f132521d848c2ea86cf9c9a7620` 提交。《清太宗文皇帝实录》另用中文维基文库 65 个固定修订页面，每页保存题名、修订号和全文。补查材料包括《崇祯实录》《清太祖武皇帝实录》及太祖实录康熙本的转录快照。27 份书目或版本快照均附 SHA-256 和逐书覆盖表。[固定底本目录](https://github.com/garychowcmu/daizhigev20/tree/4a6d6f2088825f132521d848c2ea86cf9c9a7620/史藏/别史) · [维基文库修订快照](tribute_program/program/sources/qing_taizong_pages.json) · [逐书覆盖](tribute_program/output/source_coverage.csv)
 2. **检索与审读。** 程序按卷、纪年和原文标记分段，将国名及其异写与“贡、貢、献、獻、进”等动作交叉检索。每个候选段落都有保存的纳入或排除决定，涉及进贡主体、物品、是否实收、纪年和使团归并。3,442 个候选中，1,720 段用于生成事件，1,722 段未单独入表。同一段可谈及多国，一条记录也可关联多段原文。[候选与判定理由](tribute_program/output/candidate_audit.csv) · [逐段判定](tribute_program/program/data/decisions.json) · [归并依据](tribute_program/output/merge_audit.json)
 3. **导出。** 原始 CSV 共九列，明代 1,416 条，清代 435 条，保留 61 个原始国名标签。84 条列有至少一项数量资料或明确标注的合计，其余 1,767 条数量均记为“未载”。年份沿用实录纪年对应的公元年。多条证据并列时，题名、卷号和链接按相同顺序排列。[原始 CSV](data/tribute_data.csv) · [原始建库笔记](docs/tribute_database_notes.md)
 
@@ -42,7 +42,7 @@
 ```bash
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python reproduce.py --rescan
+.venv/bin/python reproduce.py
 ```
 
 </details>
@@ -53,7 +53,7 @@ python3.12 -m venv .venv
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe reproduce.py --rescan
+.\.venv\Scripts\python.exe reproduce.py
 ```
 
 </details>
@@ -66,7 +66,7 @@ python reproduce.py --core-only --out build/core
 python reproduce.py
 ```
 
-三条命令依次为只重建数据库、核对表 1–3 和图 3 的数值、完整统计运行。加 `--rescan` 会从底本另行重跑候选检索。入口会先解开并核验乾隆朝的大文本。若需单独运行原程序，先执行一次 `--database-only`，再按原建库笔记操作。
+三条命令依次为只重建数据库、核对表 1–3 和图 3 的数值、完整统计运行。如需从史料原文重新检索候选段落，请先按原目录结构将底本文件恢复到本地的 `tribute_program/raw/`，再运行 `python reproduce.py --rescan`。入口会先解开并核验乾隆朝的大文本。若需单独运行原程序，先执行一次 `--database-only`，再按原建库笔记操作。
 
 ### 核对结果与论文的对应
 
@@ -92,7 +92,7 @@ This repository accompanies *Ming–Qing Tributary Relations Under Incomplete Hi
 
 ### From the annals to the source table
 
-1. **Texts and versions.** The principal source is the digitized Ming and Qing *Veritable Records* in `garychowcmu/daizhigev20`, fixed at commit `4a6d6f2088825f132521d848c2ea86cf9c9a7620`. The Qing Taizong annals use 65 fixed Chinese Wikisource revisions with titles, revision IDs and transcribed text. Supplementary checks cover the Chongzhen annals, the Wuhuangdi version of the Qing Taizu annals and an archived Kangxi recension of the Taizu text. The inventory covers 27 title/version snapshots, and the coverage table reports recognized volumes, gaps, candidate and cited row counts, and hashes. Volume coverage refers to these electronic texts. [Pinned source directory](https://github.com/garychowcmu/daizhigev20/tree/4a6d6f2088825f132521d848c2ea86cf9c9a7620/史藏/别史) · [Wikisource snapshots](tribute_program/raw/qing_taizong_pages.json) · [Coverage by source](tribute_program/output/source_coverage.csv)
+1. **Texts and versions.** The principal source is the digitized Ming and Qing *Veritable Records* in `garychowcmu/daizhigev20`, fixed at commit `4a6d6f2088825f132521d848c2ea86cf9c9a7620`. The Qing Taizong annals use 65 fixed Chinese Wikisource revisions with titles, revision IDs and transcribed text. Supplementary checks cover the Chongzhen annals, the Wuhuangdi version of the Qing Taizu annals and an archived Kangxi recension of the Taizu text. The inventory covers 27 title/version snapshots, and the coverage table reports recognized volumes, gaps, candidate and cited row counts, and hashes. Volume coverage refers to these electronic texts. [Pinned source directory](https://github.com/garychowcmu/daizhigev20/tree/4a6d6f2088825f132521d848c2ea86cf9c9a7620/史藏/别史) · [Wikisource snapshots](tribute_program/program/sources/qing_taizong_pages.json) · [Coverage by source](tribute_program/output/source_coverage.csv)
 2. **Discovery and review.** The scanner segments the text by volume, reign chronology and passage markers, then searches for historical polity names and tribute or presentation verbs. Archived editorial decisions record the sender, direction of transfer, receipt, goods, quantities, dates and links across passages. Of 3,442 candidate passages, 1,720 contribute to events and 1,722 are excluded as separate entries. A passage can name multiple polities, and multiple passages can support one record. [Candidate audit](tribute_program/output/candidate_audit.csv) · [Editorial decisions](tribute_program/program/data/decisions.json) · [Merge audit](tribute_program/output/merge_audit.json)
 3. **Export.** The nine-column CSV contains 1,416 Ming and 435 Qing records with 61 original polity labels. At least one quantity or shared total is recorded in 84 rows. All quantities are unspecified in 1,767 rows. Year assignments follow the annal chronology. Source titles, volumes and fixed-version links align in order when a row cites more than one passage. The bilingual field dictionary appears under the Chinese section. [Source CSV](data/tribute_data.csv) · [Original database notes, in Chinese](docs/tribute_database_notes.md)
 
@@ -110,12 +110,12 @@ Run the commands below from the repository root. The tested environment was Pyth
 
 ```bash
 python -m pip install -r requirements.txt
-python reproduce.py --rescan
+python reproduce.py
 ```
 
 The second command restores the large compressed Qianlong text, validates the source files, rebuilds the CSV, independently rescans candidate passages, fits all series, runs the simulations and generates seven figures. It writes the rebuilt CSV to `build/database/tribute_data.cvs`, the candidate comparison to `build/rescan/comparison.json` and statistical results to `build/analysis/`. The historical `.cvs` export and the supplied `.csv` are byte-identical. The `results/` directory contains one verified run.
 
-For the database alone, `python reproduce.py --database-only --out build/db-only` needs only the Python 3.10+ standard library. For the main numerical tables and the probabilities in Figure 3, use `python reproduce.py --core-only --out build/core`. Running `python reproduce.py` performs the full statistical analysis from the frozen editorial decisions. Add `--rescan` to repeat passage discovery. Before invoking individual scripts from the original database notes, run the database-only command once to restore the Qianlong snapshot.
+For the database alone, `python reproduce.py --database-only --out build/db-only` needs only the Python 3.10+ standard library. For the main numerical tables and the probabilities in Figure 3, use `python reproduce.py --core-only --out build/core`. Running `python reproduce.py` performs the full statistical analysis from the frozen editorial decisions. To rerun the search for candidate passages in the historical texts, first restore the source files under `tribute_program/raw/` using their original directory structure, then run `python reproduce.py --rescan`. Before invoking individual scripts from the original database notes, run the database-only command once to restore the Qianlong snapshot.
 
 ### What was verified
 
