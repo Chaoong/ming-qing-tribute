@@ -1,0 +1,5 @@
+scenario,replicates,detections,paper_detections,fraction,lower95,upper95,located
+constant_poisson,120,0,0,0.0,0,0.03027297257742007,
+true_rate_decline,120,120,120,1.0,0.9697270274225799,1,110
+recording_decline,120,120,120,1.0,0.9697270274225799,1,110
+constant_overdispersed,120,11,11,0.09166666666666666,0.046652269655248525,0.15809854119583328,

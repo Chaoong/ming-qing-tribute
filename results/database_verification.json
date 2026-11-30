@@ -1,0 +1,23 @@
+{
+  "rows": 1851,
+  "columns": [
+    "年份",
+    "王朝",
+    "朝贡国",
+    "物品",
+    "来源题名",
+    "卷号",
+    "史料原文",
+    "转录来源",
+    "来源连接"
+  ],
+  "all_candidates_closed": 3442,
+  "item_entries": 2868,
+  "item_entries_with_reported_quantity_or_shared_total": 185,
+  "rows_with_only_cross_country_total_restriction": 6,
+  "identical_rows": 0,
+  "raw_snapshot_hashes_verified": 27,
+  "csv_sha256": "bf21d65e10bfee17e40b52ac4c1c0674747295b7e1f27934e88dfaa1faad8122",
+  "checks_passed": true,
+  "meaning": "结构、闭合判定、逐行导出一致性与源文件哈希校验；不能替代影印本校勘或证明历史事件零漏收。"
+}

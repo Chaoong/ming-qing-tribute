@@ -1,0 +1,28 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "input_sha256": "bf21d65e10bfee17e40b52ac4c1c0674747295b7e1f27934e88dfaa1faad8122",
+  "main_records": 1553,
+  "series": 11,
+  "group_years": 2798,
+  "math_checks": {
+    "numerical_integration": true,
+    "exhaustive_partitions": true,
+    "fixed_seed": true
+  },
+  "verified_printed_values": 204,
+  "mode": "full",
+  "matplotlib": "3.10.8",
+  "posterior_draws_per_series": 3000,
+  "prior_draws_per_dynasty": 15000,
+  "sensitivity_fits": 132,
+  "simulations": 480,
+  "short_window_ends": {
+    "Ming": 1600,
+    "Qing": 1850
+  },
+  "posterior_seed_base": 20261007,
+  "prior_seed": 841726,
+  "simulation_seed": 94072026
+}

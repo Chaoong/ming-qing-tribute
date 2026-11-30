@@ -1,0 +1,205 @@
+table,series,field,calculated,printed,passed
+1,Ming / Korea,records,589,589,True
+1,Ming / Korea,source_groups,582,582,True
+1,Ming / Korea,positive_years,200,200,True
+1,Ming / Korea,first_record,1369,1369,True
+1,Ming / Korea,last_record,1626,1626,True
+2,Ming / Korea,p_any,1.0,>.999,True
+2,Ming / Korea,selected_k,3,3,True
+2,Ming / Korea,p_selected,0.9203172181177773,.920,True
+2,Ming / Korea,change_years,1403 1487 1574,1403 1487 1574,True
+Figure 3,Ming / Korea,p0,2.0117918192315794e-32,.000,True
+Figure 3,Ming / Korea,p1,6.395094304328692e-12,.000,True
+Figure 3,Ming / Korea,p2,6.596448255372315e-08,.000,True
+Figure 3,Ming / Korea,p3,0.9203172181177773,.920,True
+Figure 3,Ming / Korea,p4,0.07968271591134836,.080,True
+1,Ming / Ryukyu,records,274,274,True
+1,Ming / Ryukyu,source_groups,250,250,True
+1,Ming / Ryukyu,positive_years,139,139,True
+1,Ming / Ryukyu,first_record,1372,1372,True
+1,Ming / Ryukyu,last_record,1626,1626,True
+2,Ming / Ryukyu,p_any,1.0,>.999,True
+2,Ming / Ryukyu,selected_k,4,4,True
+2,Ming / Ryukyu,p_selected,0.4549959266840095,.455,True
+2,Ming / Ryukyu,change_years,1392 1448 1481 1588,1392 1448 1481 1588,True
+Figure 3,Ming / Ryukyu,p0,1.397503050397193e-38,.000,True
+Figure 3,Ming / Ryukyu,p1,0.031624340513270816,.032,True
+Figure 3,Ming / Ryukyu,p2,0.0854045986441499,.085,True
+Figure 3,Ming / Ryukyu,p3,0.4279751341585586,.428,True
+Figure 3,Ming / Ryukyu,p4,0.4549959266840095,.455,True
+1,Ming / Siam,records,84,84,True
+1,Ming / Siam,source_groups,84,84,True
+1,Ming / Siam,positive_years,62,62,True
+1,Ming / Siam,first_record,1371,1371,True
+1,Ming / Siam,last_record,1623,1623,True
+2,Ming / Siam,p_any,0.9999999999999993,>.999,True
+2,Ming / Siam,selected_k,2,2,True
+2,Ming / Siam,p_selected,0.40937996669882365,.409,True
+2,Ming / Siam,change_years,1429 1492,1429 1492,True
+Figure 3,Ming / Siam,p0,6.665787758075312e-16,.000,True
+Figure 3,Ming / Siam,p1,0.18702372504965348,.187,True
+Figure 3,Ming / Siam,p2,0.40937996669882365,.409,True
+Figure 3,Ming / Siam,p3,0.30847773716711785,.308,True
+Figure 3,Ming / Siam,p4,0.0951185710844176,.095,True
+1,Ming / Vietnam,records,82,82,True
+1,Ming / Vietnam,source_groups,82,82,True
+1,Ming / Vietnam,positive_years,63,63,True
+1,Ming / Vietnam,first_record,1369,1369,True
+1,Ming / Vietnam,last_record,1626,1626,True
+2,Ming / Vietnam,p_any,0.9999999663439532,>.999,True
+2,Ming / Vietnam,selected_k,4,4,True
+2,Ming / Vietnam,p_selected,0.5488503552672304,.549,True
+2,Ming / Vietnam,change_years,1405 1427 1462 1516,1405 1427 1462 1516,True
+Figure 3,Ming / Vietnam,p0,3.365604687173004e-08,.000,True
+Figure 3,Ming / Vietnam,p1,0.08146864648402194,.081,True
+Figure 3,Ming / Vietnam,p2,0.06558231008845777,.066,True
+Figure 3,Ming / Vietnam,p3,0.30409865450422907,.304,True
+Figure 3,Ming / Vietnam,p4,0.5488503552672304,.549,True
+1,Ming / Champa,records,78,78,True
+1,Ming / Champa,source_groups,78,78,True
+1,Ming / Champa,positive_years,72,72,True
+1,Ming / Champa,first_record,1369,1369,True
+1,Ming / Champa,last_record,1543,1543,True
+2,Ming / Champa,p_any,1.0,>.999,True
+2,Ming / Champa,selected_k,2,2,True
+2,Ming / Champa,p_selected,0.6910398025965002,.691,True
+2,Ming / Champa,change_years,1449 1511,1449 1511,True
+Figure 3,Ming / Champa,p0,1.8734561783886725e-18,.000,True
+Figure 3,Ming / Champa,p1,0.006044550852319738,.006,True
+Figure 3,Ming / Champa,p2,0.6910398025965002,.691,True
+Figure 3,Ming / Champa,p3,0.25892716570999724,.259,True
+Figure 3,Ming / Champa,p4,0.043988480841171705,.044,True
+1,Ming / Java,records,56,56,True
+1,Ming / Java,source_groups,56,56,True
+1,Ming / Java,positive_years,34,34,True
+1,Ming / Java,first_record,1370,1370,True
+1,Ming / Java,last_record,1499,1499,True
+2,Ming / Java,p_any,1.0,>.999,True
+2,Ming / Java,selected_k,3,3,True
+2,Ming / Java,p_selected,0.3640783133991295,.364,True
+2,Ming / Java,change_years,1403 1448 1468,1403 1448 1468,True
+Figure 3,Ming / Java,p0,5.725506092609481e-20,.000,True
+Figure 3,Ming / Java,p1,0.19083454469018743,.191,True
+Figure 3,Ming / Java,p2,0.34295711682648344,.343,True
+Figure 3,Ming / Java,p3,0.3640783133991295,.364,True
+Figure 3,Ming / Java,p4,0.10213002508420176,.102,True
+1,Ming / Japan,records,26,26,True
+1,Ming / Japan,source_groups,26,26,True
+1,Ming / Japan,positive_years,21,21,True
+1,Ming / Japan,first_record,1371,1371,True
+1,Ming / Japan,last_record,1549,1549,True
+2,Ming / Japan,p_any,0.9977078973747457,.998,True
+2,Ming / Japan,selected_k,2,2,True
+2,Ming / Japan,p_selected,0.4515094578153628,.452,True
+2,Ming / Japan,change_years,1411 1550,1411 1550,True
+Figure 3,Ming / Japan,p0,0.002292102625254267,.002,True
+Figure 3,Ming / Japan,p1,0.4286470141790798,.429,True
+Figure 3,Ming / Japan,p2,0.4515094578153628,.452,True
+Figure 3,Ming / Japan,p3,0.10360116377300632,.104,True
+Figure 3,Ming / Japan,p4,0.013950261607298136,.014,True
+1,Qing / Korea,records,199,199,True
+1,Qing / Korea,source_groups,199,199,True
+1,Qing / Korea,positive_years,155,155,True
+1,Qing / Korea,first_record,1644,1644,True
+1,Qing / Korea,last_record,1891,1891,True
+2,Qing / Korea,p_any,1.0,>.999,True
+2,Qing / Korea,selected_k,3,3,True
+2,Qing / Korea,p_selected,0.7981987712201313,.798,True
+2,Qing / Korea,change_years,1665 1735 1863,1665 1735 1863,True
+Figure 3,Qing / Korea,p0,7.078835078456822e-18,.000,True
+Figure 3,Qing / Korea,p1,1.0692979672884029e-15,.000,True
+Figure 3,Qing / Korea,p2,0.005246844283148783,.005,True
+Figure 3,Qing / Korea,p3,0.7981987712201313,.798,True
+Figure 3,Qing / Korea,p4,0.19655438449672075,.197,True
+1,Qing / Ryukyu,records,86,86,True
+1,Qing / Ryukyu,source_groups,86,86,True
+1,Qing / Ryukyu,positive_years,81,81,True
+1,Qing / Ryukyu,first_record,1653,1653,True
+1,Qing / Ryukyu,last_record,1873,1873,True
+2,Qing / Ryukyu,p_any,0.96606355360609,.966,True
+2,Qing / Ryukyu,selected_k,2,2,True
+2,Qing / Ryukyu,p_selected,0.475030923077394,.475,True
+2,Qing / Ryukyu,change_years,1679 1872,1679 1872,True
+Figure 3,Qing / Ryukyu,p0,0.033936446393910046,.034,True
+Figure 3,Qing / Ryukyu,p1,0.36256409020351066,.363,True
+Figure 3,Qing / Ryukyu,p2,0.475030923077394,.475,True
+Figure 3,Qing / Ryukyu,p3,0.11431193370290456,.114,True
+Figure 3,Qing / Ryukyu,p4,0.014156606622272748,.014,True
+1,Qing / Siam,records,41,41,True
+1,Qing / Siam,source_groups,41,41,True
+1,Qing / Siam,positive_years,38,38,True
+1,Qing / Siam,first_record,1665,1665,True
+1,Qing / Siam,last_record,1853,1853,True
+2,Qing / Siam,p_any,0.9998230399182528,>.999,True
+2,Qing / Siam,selected_k,2,2,True
+2,Qing / Siam,p_selected,0.6428149751765373,.643,True
+2,Qing / Siam,change_years,1781 1854,1781 1854,True
+Figure 3,Qing / Siam,p0,0.00017696008174711866,.000,True
+Figure 3,Qing / Siam,p1,0.003010142202348366,.003,True
+Figure 3,Qing / Siam,p2,0.6428149751765373,.643,True
+Figure 3,Qing / Siam,p3,0.2749969474221949,.275,True
+Figure 3,Qing / Siam,p4,0.07900097511716624,.079,True
+1,Qing / Vietnam,records,38,38,True
+1,Qing / Vietnam,source_groups,38,38,True
+1,Qing / Vietnam,positive_years,38,38,True
+1,Qing / Vietnam,first_record,1660,1660,True
+1,Qing / Vietnam,last_record,1873,1873,True
+2,Qing / Vietnam,p_any,0.3406728981682283,.341,True
+2,Qing / Vietnam,selected_k,0,0,True
+2,Qing / Vietnam,p_selected,0.6593271018317717,.659,True
+2,Qing / Vietnam,change_years,,,True
+Figure 3,Qing / Vietnam,p0,0.6593271018317717,.659,True
+Figure 3,Qing / Vietnam,p1,0.27282177272344205,.273,True
+Figure 3,Qing / Vietnam,p2,0.05887170081797261,.059,True
+Figure 3,Qing / Vietnam,p3,0.008108410300814575,.008,True
+Figure 3,Qing / Vietnam,p4,0.000871014325992489,.001,True
+3,Ming / Vietnam / 1369,end,1404,1404,True
+3,Ming / Vietnam / 1369,records,25,25,True
+3,Ming / Vietnam / 1369,mean,0.6891891891891891,.689,True
+3,Ming / Vietnam / 1369,lower95,0.4481322482314451,.448,True
+3,Ming / Vietnam / 1369,upper95,0.9812971928254846,.981,True
+3,Ming / Vietnam / 1405,end,1426,1426,True
+3,Ming / Vietnam / 1405,records,0,0,True
+3,Ming / Vietnam / 1405,mean,0.021739130434782608,.022,True
+3,Ming / Vietnam / 1405,lower95,2.1349328634244683e-05,.000,True
+3,Ming / Vietnam / 1405,upper95,0.10921491711554104,.109,True
+3,Ming / Vietnam / 1427,end,1461,1461,True
+3,Ming / Vietnam / 1427,records,31,31,True
+3,Ming / Vietnam / 1427,mean,0.875,.875,True
+3,Ming / Vietnam / 1427,lower95,0.5965315954930419,.597,True
+3,Ming / Vietnam / 1427,upper95,1.2059665356567515,1.206,True
+3,Qing / Siam / 1644,end,1780,1780,True
+3,Qing / Siam / 1644,records,11,11,True
+3,Qing / Siam / 1644,mean,0.08333333333333333,.083,True
+3,Qing / Siam / 1644,lower95,0.0423498258059871,.042,True
+3,Qing / Siam / 1644,upper95,0.1379551711969413,.138,True
+3,Qing / Siam / 1781,end,1853,1853,True
+3,Qing / Siam / 1781,records,30,30,True
+3,Qing / Siam / 1781,mean,0.41216216216216217,.412,True
+3,Qing / Siam / 1781,lower95,0.27907525592774646,.279,True
+3,Qing / Siam / 1781,upper95,0.5707867394784396,.571,True
+3,Qing / Siam / 1854,end,1891,1891,True
+3,Qing / Siam / 1854,records,0,0,True
+3,Qing / Siam / 1854,mean,0.01282051282051282,.013,True
+3,Qing / Siam / 1854,lower95,1.259062970737507e-05,.000,True
+3,Qing / Siam / 1854,upper95,0.0644087972732678,.064,True
+3,Qing / Korea / 1644,end,1664,1664,True
+3,Qing / Korea / 1644,records,39,39,True
+3,Qing / Korea / 1644,mean,1.7954545454545454,1.795,True
+3,Qing / Korea / 1644,lower95,1.2797477916690834,1.280,True
+3,Qing / Korea / 1644,upper95,2.3971079549614323,2.397,True
+3,Qing / Korea / 1665,end,1734,1734,True
+3,Qing / Korea / 1665,records,7,7,True
+3,Qing / Korea / 1665,mean,0.1056338028169014,.106,True
+3,Qing / Korea / 1665,lower95,0.04409956193692432,.044,True
+3,Qing / Korea / 1665,upper95,0.193580231432697,.194,True
+3,Qing / Korea / 1735,end,1862,1862,True
+3,Qing / Korea / 1735,records,144,144,True
+3,Qing / Korea / 1735,mean,1.12015503875969,1.120,True
+3,Qing / Korea / 1735,lower95,0.9449658987027977,.945,True
+3,Qing / Korea / 1735,upper95,1.310021395773463,1.310,True
+3,Qing / Korea / 1863,end,1891,1891,True
+3,Qing / Korea / 1863,records,9,9,True
+3,Qing / Korea / 1863,mean,0.31666666666666665,.317,True
+3,Qing / Korea / 1863,lower95,0.14844194136646618,.148,True
+3,Qing / Korea / 1863,upper95,0.5475387810288282,.548,True
