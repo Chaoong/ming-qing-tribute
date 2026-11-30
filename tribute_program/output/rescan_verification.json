@@ -1,0 +1,8 @@
+{
+  "discovered_candidates": 3442,
+  "reviewed_snapshot_candidates": 3442,
+  "new_ids_requiring_a_new_review": [],
+  "frozen_ids_not_rediscovered": [],
+  "main_table_modified": false,
+  "note": "新候选绝不自动写成未载，也不自动追加主表。"
+}

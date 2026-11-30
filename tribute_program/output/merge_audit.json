@@ -1,0 +1,559 @@
+[
+  {
+    "keep": "9b60b0604989",
+    "other": "b01479ea50cd",
+    "reason": "原文明言阿蒲察都与浮那姑是同行异舟、遇风相失后至，合为同一使团的分批到达。",
+    "keep_event": "9b60b0604989:0",
+    "other_event": "b01479ea50cd:0"
+  },
+  {
+    "keep": "1435a66a0af7",
+    "other": "8a5aa619f048",
+    "reason": "原文明言义鲁结制与步马结制同行遇风后至，合为同一使团。",
+    "keep_event": "1435a66a0af7:0",
+    "other_event": "8a5aa619f048:0"
+  },
+  {
+    "keep": "c96a2341d34f",
+    "other": "73520f34f4b2",
+    "reason": "同年同使坤普论直的贡入与贡物给价奏报；给价条补充碗石1380斤，不另计使团。",
+    "keep_event": "c96a2341d34f:0",
+    "other_event": "73520f34f4b2:0"
+  },
+  {
+    "keep": "d07f458abdac",
+    "other": "cd07bd3bef5f",
+    "reason": "同年黎麟之子黎浚遣黎傅请封的贡入与请封赐宴重复记载。",
+    "keep_event": "d07f458abdac:0",
+    "other_event": "cd07bd3bef5f:0"
+  },
+  {
+    "keep": "098d0c21c8d0",
+    "other": "af3a0b12c266",
+    "reason": "正使坤怗谢提先至，随后明确记续到副使坤禄群谢堤，合为同一使团分批抵达。",
+    "keep_event": "098d0c21c8d0:0",
+    "other_event": "af3a0b12c266:0"
+  },
+  {
+    "keep": "5d8d5de12251",
+    "other": "a8061059a6c5",
+    "reason": "同年黎公路使团贡入和归赐记载，后一条补国王姓名，未见再遣使的断语。",
+    "keep_event": "5d8d5de12251:0",
+    "other_event": "a8061059a6c5:0"
+  },
+  {
+    "keep": "665e3acf10ee",
+    "other": "c4cd150f2ae8",
+    "reason": "跨纪年相邻两卷的李陆、安瑚使团记录；依前条别遣分为两团，安瑚马并入第二团。",
+    "keep_event": "665e3acf10ee:1",
+    "other_event": "c4cd150f2ae8:0"
+  },
+  {
+    "keep": "b137a7bc5df0",
+    "other": "96705016ccc6",
+    "reason": "同一暹罗坤江悦使团，后条讨论所携表文文字，不新增使团。",
+    "evidence_only": true
+  },
+  {
+    "keep": "76875ef383e6",
+    "other": "ec55da8b8ee0",
+    "reason": "同年同一占城王孙沙不登古鲁使团，后条补同行使臣偃善挐巴地。",
+    "evidence_only": true
+  },
+  {
+    "keep": "6b8a48720c17",
+    "other": "bdd7997cae26",
+    "reason": "同年同一火者哈只等使团的后续进方物给赏记载，补入原两国行。",
+    "evidence_only": true
+  },
+  {
+    "keep": "b87cdaaf2b82",
+    "other": "2dacda3a0479",
+    "reason": "相邻两卷跨年同一梁显使团的贡入赐宴重复记载。",
+    "evidence_only": true
+  },
+  {
+    "keep": "92bf0514f531",
+    "other": "76047ecbde08",
+    "reason": "1539年日本恢复通贡的到岸奏报与1540年硕鼎使团入京记录，后者补明马及方物。",
+    "evidence_only": true
+  },
+  {
+    "keep": "b82b9cb2e059",
+    "other": "c193616b7032",
+    "reason": "同一崇德三年锦阳君朴瀰使团先后呈万寿、冬至表，合为一次使团。",
+    "keep_event": "b82b9cb2e059:0",
+    "other_event": "c193616b7032:0"
+  },
+  {
+    "keep": "a74dfdd7d8b1",
+    "other": "435642557bc9",
+    "reason": "同一琉球尚质首次缴明敕印请新敕印的贡入及礼部议奏。",
+    "keep_event": "a74dfdd7d8b1:0",
+    "other_event": "435642557bc9:0"
+  },
+  {
+    "keep": "c3636b52f48c",
+    "other": "124b9825ce52",
+    "reason": "相邻两卷跨年同一锦林君李恺允使团，后条补三节和谢恩使命。",
+    "keep_event": "c3636b52f48c:0",
+    "other_event": "124b9825ce52:0"
+  },
+  {
+    "keep": "99c38d9cae74",
+    "other": "f329b92935d5",
+    "reason": "同卷暹罗贡入与短缺核验，后者不新增使团。",
+    "keep_event": "99c38d9cae74:0",
+    "other_event": "f329b92935d5:0"
+  },
+  {
+    "keep": "3c73c902fe4d",
+    "other": "b8db4d09dda2",
+    "reason": "同一黎维正使团的进岁贡与贡物短缺核验；补入金银器皿。",
+    "keep_event": "3c73c902fe4d:0",
+    "other_event": "b8db4d09dda2:0"
+  },
+  {
+    "keep": "b5da1e535685",
+    "other": "8442aee9bfb1",
+    "reason": "同年同三名陪臣阮仲常、武晖、武惟宰告哀兼补岁贡，合为一次使团。",
+    "keep_event": "b5da1e535685:0",
+    "other_event": "8442aee9bfb1:0"
+  },
+  {
+    "keep": "453da0e1577b",
+    "other": "cf0936857231",
+    "reason": "同年三大节贡入与礼部移准盈余的核收，后者不另算新使团。",
+    "keep_event": "453da0e1577b:0",
+    "other_event": "cf0936857231:0"
+  },
+  {
+    "keep": "f40bbaa51870",
+    "other": "d34ebf397437",
+    "reason": "同一1369年蒲旦麻都使团的来贡与册封答诏。",
+    "evidence_only": true
+  },
+  {
+    "keep": "5689940fa74e",
+    "other": "9ad5b1a1031f",
+    "reason": "同卷同一占城王孙使团，答敕复述贡物，不再计一次。",
+    "evidence_only": true
+  },
+  {
+    "keep": "3ad6074e6696",
+    "other": "77334c8e4b60",
+    "reason": "原文明言浮那姑是与佳期巴那同行遇风后至，只补至琉球事件。",
+    "keep_event": "3ad6074e6696:0",
+    "other_event": "77334c8e4b60:0"
+  },
+  {
+    "keep": "02a224c0dfb9",
+    "other": "a9a93a859b27",
+    "reason": "同一苏门答剌巴母及满剌加一思马使团后续赐还。",
+    "evidence_only": true
+  },
+  {
+    "keep": "40616697c952",
+    "other": "85fa64c1df95",
+    "reason": "同一高乃生使团的贡入与修船请求。",
+    "keep_event": "40616697c952:1",
+    "other_event": "85fa64c1df95:0"
+  },
+  {
+    "keep": "5a264f2dc097",
+    "other": "5cced1b5ff75",
+    "reason": "同卷榜葛剌献麒麟、白鹦鹉的礼部请贺，不是新使团。",
+    "evidence_only": true
+  },
+  {
+    "keep": "7c779b714f7a",
+    "other": "bba5be674942",
+    "reason": "同一且杨乐催使团的后条补明黑象；不新计一次。舞牌旗黑象沿原文名词组合保留。",
+    "keep_event": "7c779b714f7a:1",
+    "other_event": "bba5be674942:0"
+  },
+  {
+    "keep": "db09b7323103",
+    "other": "30d1b74956bd",
+    "reason": "同一暹罗坤普论直贡使陛辞敕书复述方物。",
+    "evidence_only": true
+  },
+  {
+    "keep": "8a81e668fa51",
+    "other": "e26aa32ebfa6",
+    "reason": "同年福建等待贼平的起运奏报与入朝贡马方物记录，作为同批贡物运输背景。",
+    "evidence_only": true
+  },
+  {
+    "keep": "822d592b2723",
+    "other": "61ec8a747bc9",
+    "reason": "相邻两卷同一安南黎浚贺复正大统使团的贡入和答敕。",
+    "keep_event": "822d592b2723:1",
+    "other_event": "61ec8a747bc9:0"
+  },
+  {
+    "keep": "ff88fe3f2b20",
+    "other": "2d50e813217e",
+    "reason": "1468年清启使团至1469年议贡物给价。",
+    "evidence_only": true
+  },
+  {
+    "keep": "ff88fe3f2b20",
+    "other": "900b294d0ec1",
+    "reason": "同一清启使团1469年陛辞答敕。",
+    "evidence_only": true
+  },
+  {
+    "keep": "e747c439d2cd",
+    "other": "872e3fb9a840",
+    "reason": "后续复书明确贡来礼物虽不足额亦收纳，作为接纳证据；金银牛角为未送项目。",
+    "evidence_only": true
+  },
+  {
+    "keep": "30ce452e9fbb",
+    "other": "b8e60540d6f0",
+    "reason": "同一李士英使团返国答书和赐物，非新贡次。",
+    "evidence_only": true
+  },
+  {
+    "keep": "a74dfdd7d8b1",
+    "other": "3bacdc83e0dd",
+    "reason": "琉球马宗毅首次入清贡使的册封诏再次叙述，合入首次事件。",
+    "evidence_only": true
+  },
+  {
+    "keep": "9c5cb3ec6a8f",
+    "other": "217bba38f401",
+    "reason": "安南黎维禧谢褒奖的贡入与紧接的核额奏报，同批方物。",
+    "keep_event": "9c5cb3ec6a8f:0",
+    "other_event": "217bba38f401:0"
+  },
+  {
+    "keep": "0cf689cd8225",
+    "other": "5fb7f91cfed5",
+    "reason": "同一苏禄首次来贡使团，从到闽至接待敕谕。",
+    "keep_event": "0cf689cd8225:0",
+    "other_event": "5fb7f91cfed5:0"
+  },
+  {
+    "keep": "0cf689cd8225",
+    "other": "c6c070e75eb9",
+    "reason": "苏禄首次来贡的答敕，非另一个使团。",
+    "keep_event": "0cf689cd8225:0",
+    "other_event": "c6c070e75eb9:0"
+  },
+  {
+    "keep": "2c2877d40bbb",
+    "other": "42d497585f1c",
+    "reason": "同一毛鸿基使团的抵闽与收贡处理；准抵下次贡年不新增使命。",
+    "keep_event": "2c2877d40bbb:0",
+    "other_event": "42d497585f1c:0"
+  },
+  {
+    "keep": "0ffbce6a2008",
+    "other": "7b8c0fd044ff",
+    "reason": "首次南掌岛孙备贡与随后答敕。",
+    "keep_event": "0ffbce6a2008:0",
+    "other_event": "7b8c0fd044ff:0"
+  },
+  {
+    "keep": "3862f56ce655",
+    "other": "f16fc9e6d9c8",
+    "reason": "1752至1753年同批暹罗贡使抵粤和礼部收贡。",
+    "keep_event": "3862f56ce655:0",
+    "other_event": "f16fc9e6d9c8:0"
+  },
+  {
+    "keep": "326fe90c2cd4",
+    "other": "0ebb502c7893",
+    "reason": "同一唠独万喳喇使团到闽和随后护送；不把跨年记载拆为两团。",
+    "keep_event": "326fe90c2cd4:0",
+    "other_event": "0ebb502c7893:0"
+  },
+  {
+    "keep": "34ebb306e244",
+    "other": "45501e50929f",
+    "reason": "同一业渺瑞洞等使团由边境到大理的转运谕令。",
+    "evidence_only": true
+  },
+  {
+    "keep": "686f91160db8",
+    "other": "ee7a7e30033b",
+    "reason": "同卷暹罗遣使方物与答敕。",
+    "keep_event": "686f91160db8:1",
+    "other_event": "ee7a7e30033b:0"
+  },
+  {
+    "keep": "3d77c424c9c4",
+    "other": "e0d77e1c5261",
+    "reason": "1790年迟到暹罗祝寿贡使缓行至1791年初接待。",
+    "keep_event": "3d77c424c9c4:1",
+    "other_event": "e0d77e1c5261:0"
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "f0650947b09c",
+    "reason": "同一1792年廓尔喀降后贡使及象马分批转运的连续记载。",
+    "evidence_only": true
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "f7828c026fe3",
+    "reason": "同一1792年廓尔喀降后贡使及象马分批转运的连续记载。",
+    "evidence_only": true
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "07c901eba295",
+    "reason": "同一1792年廓尔喀降后贡使及象马分批转运的连续记载。",
+    "evidence_only": true
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "4790504c61eb",
+    "reason": "同一1792年廓尔喀降后贡使及象马分批转运的连续记载。",
+    "evidence_only": true
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "6134cf9252c8",
+    "reason": "1792年廓尔喀使团象马次年经青海转送的同批后续记录。",
+    "evidence_only": true
+  },
+  {
+    "keep": "44f84ed7a640",
+    "other": "df933ebf295e",
+    "reason": "同次琉球谢封使团从留抵改为收受的复奏。",
+    "keep_event": "44f84ed7a640:0",
+    "other_event": "df933ebf295e:0"
+  },
+  {
+    "keep": "f073069fa9f8",
+    "other": "9d75d076f091",
+    "reason": "1818年副贡船抵粤并候次年嘉庆六旬庆典的同批暹罗使命。",
+    "keep_event": "f073069fa9f8:1",
+    "other_event": "9d75d076f091:0"
+  },
+  {
+    "keep": "dc39b8e41395",
+    "other": "1936b41e2ceb",
+    "reason": "1834年暹罗例贡使抵粤，续见1835年初京师收贡。",
+    "keep_event": "dc39b8e41395:1",
+    "other_event": "1936b41e2ceb:0"
+  },
+  {
+    "keep": "1021d64e2344",
+    "other": "5b2e285ec4ae",
+    "reason": "同卷同一琉球谢封使命的留抵改收。",
+    "evidence_only": true
+  },
+  {
+    "keep": "3871b090a035",
+    "other": "4f0c22785ea1",
+    "reason": "同批琉球贡物留存及使臣请待道路疏通入京。",
+    "evidence_only": true
+  },
+  {
+    "keep": "3871b090a035",
+    "other": "5a36e22c5b83",
+    "reason": "1854年抵闽等候至1855年入京的同次琉球贡使。",
+    "keep_event": "3871b090a035:0",
+    "other_event": "5a36e22c5b83:0"
+  },
+  {
+    "keep": "1686909ad170",
+    "other": "230c3051489c",
+    "reason": "1870年请贡驯象二只方物，1871年明确已到京；前请后到同一使命。",
+    "evidence_only": true
+  },
+  {
+    "keep": "eeaee2ba1671",
+    "other": "7e40969e0fb8",
+    "reason": "景泰四年允澎使团来贡与同年贡物议价清单，数量只取今所贡。",
+    "keep_event": "eeaee2ba1671:0",
+    "other_event": "7e40969e0fb8:0"
+  },
+  {
+    "keep": "ad185d44a676",
+    "other": "52eb08e9609e",
+    "reason": "弘治十一年末李荪种马使团与十二年初收贡赏赉。",
+    "keep_event": "ad185d44a676:0",
+    "other_event": "52eb08e9609e:0"
+  },
+  {
+    "keep": "d3b9dadd3821",
+    "other": "dd812769484f",
+    "reason": "同卷朝鲜姜士弼贺登极长至使团与冬至日概述同一贡入。",
+    "keep_event": "d3b9dadd3821:0",
+    "other_event": "dd812769484f:0"
+  },
+  {
+    "keep": "88bc2519f70c",
+    "other": "cb63590d61c1",
+    "reason": "同一1724年安南范谦益使团由桂林进京及后续收贡。",
+    "keep_event": "88bc2519f70c:0",
+    "other_event": "cb63590d61c1:0"
+  },
+  {
+    "keep": "e6bdf7f027c7",
+    "other": "7134a364927b",
+    "reason": "1672年暹罗抵粤核贡额与1673年进京表贡请印。",
+    "keep_event": "e6bdf7f027c7:0",
+    "other_event": "7134a364927b:0"
+  },
+  {
+    "keep": "0e3c06cb9008",
+    "other": "2b70c8e65357",
+    "reason": "1792年同一廓尔喀降后使团，后条明载驯象五只；其中分赐西藏二只不从贡入总量扣除。",
+    "keep_event": "0e3c06cb9008:0",
+    "other_event": "2b70c8e65357:0"
+  },
+  {
+    "keep": "8d87792d2b07",
+    "other": "8a6172493fc7",
+    "reason": "1798年正月同一琉球尚温使团贡入与两日后答敕。",
+    "keep_event": "8d87792d2b07:0",
+    "other_event": "8a6172493fc7:0"
+  },
+  {
+    "keep": "eea28cd71a48",
+    "other": "cc9cbbfc871e",
+    "reason": "1831年正月朝鲜贡使所送布匹的抬送案，补入当月三节岁贡的物品，不按案件另计使团。",
+    "keep_event": "eea28cd71a48:0",
+    "other_event": "cc9cbbfc871e:0"
+  },
+  {
+    "keep": "09c5b634ac0f",
+    "other": "85625c4b49cc",
+    "reason": "1853年缅甸贡使十一月免来京并收象，十二月同批收贡的简记。",
+    "keep_event": "09c5b634ac0f:0",
+    "other_event": "85625c4b49cc:0"
+  },
+  {
+    "keep": "3ce5f3cc9179",
+    "other": "bec44504be76",
+    "reason": "1814年补贡两船漂散后1815年赴京；另起补贡船明确留粤抵1816年，因此1815年京师收贡归前一使团。",
+    "keep_event": "3ce5f3cc9179:0",
+    "other_event": "bec44504be76:0"
+  },
+  {
+    "keep": "0260382d52c5",
+    "other": "740f9f9e9830",
+    "reason": "1736年三节岁贡的二月核收移准，余黄细苎补入同批实物。",
+    "keep_event": "0260382d52c5:0",
+    "other_event": "740f9f9e9830:0"
+  },
+  {
+    "keep": "76f77ca645ce",
+    "other": "5b3e593b1de3",
+    "reason": "世宗卷438同日同使臣尹釜；异体字及缺字形成重复段落。",
+    "evidence_only": true
+  },
+  {
+    "keep": "6a77004ee585",
+    "other": "aeeff9d1666f",
+    "reason": "洪武十七年高丽崔涓金进宜二千马，前条抵辽东，后条由辽东送京；同批二千匹。",
+    "keep_event": "6a77004ee585:0",
+    "other_event": "aeeff9d1666f:0"
+  },
+  {
+    "keep": "6995358b875c",
+    "other": "11101d369436",
+    "reason": "1488年同使臣阿剌倒剌癿核收玉石与宴赐；玉与玉石统一品名。",
+    "keep_event": "6995358b875c:0",
+    "other_event": "11101d369436:0"
+  },
+  {
+    "keep": "7272f20693f0",
+    "other": "79360c7ebc4a",
+    "reason": "孝宗卷38、39同一1490年进兽使团，皇帝准继续赴京，日给羊是饲料而非贡数。",
+    "evidence_only": true
+  },
+  {
+    "keep": "9129d511df9d",
+    "other": "94e02117b2e7",
+    "reason": "宣宗卷20模都古先到，卷22明言佳期巴那原为同行、遇风后到；同一使团分舟抵达。",
+    "keep_event": "9129d511df9d:0",
+    "other_event": "94e02117b2e7:0"
+  },
+  {
+    "keep": "dcba150be4e3",
+    "other": "53eea47998bd",
+    "reason": "1427年同一火者撒剌使团在途与抵达。",
+    "evidence_only": true
+  },
+  {
+    "keep": "6ffe498b5894",
+    "other": "fb7054dc1ff4",
+    "reason": "同一1483年狮子使团在京加赏及后续遣还，时间、速檀阿黑麻及贡物相接。",
+    "evidence_only": true
+  },
+  {
+    "keep": "6ffe498b5894",
+    "other": "a64dcc7b4383",
+    "reason": "同一1483年狮子使团在京加赏及后续遣还，时间、速檀阿黑麻及贡物相接。",
+    "evidence_only": true
+  },
+  {
+    "keep": "6ffe498b5894",
+    "other": "17c285d29aaa",
+    "reason": "同一1483年狮子使团在京加赏及后续遣还，时间、速檀阿黑麻及贡物相接。",
+    "evidence_only": true
+  },
+  {
+    "keep": "69b07afc24f6",
+    "other": "56a95ff02ec2",
+    "reason": "武宗卷69、70相接，均速坛满速儿差遣的土鲁番及撒马儿罕使团；前条赐衣后条具体记哈剌牙的宴赏。",
+    "keep_event": "69b07afc24f6:0",
+    "other_event": "56a95ff02ec2:0"
+  },
+  {
+    "keep": "0854ceaa73b8",
+    "other": "05c92038e933",
+    "reason": "1593年朝鲜复都上表谢援与随后答敕，答敕明称昨者上表进方物来谢。",
+    "keep_event": "0854ceaa73b8:0",
+    "other_event": "05c92038e933:0"
+  },
+  {
+    "keep": "ac3aa8eeb21f",
+    "other": "51a5b6faf918",
+    "reason": "1439年同一劄法儿使团贡入与请求以玉石换熟铁，玉石数未载。",
+    "keep_event": "ac3aa8eeb21f:0",
+    "other_event": "51a5b6faf918:0"
+  },
+  {
+    "keep": "2ae39bdc08f2",
+    "other": "2be042fb8f9f",
+    "reason": "1445年伯烟答巴失、伯颜答八失系相邻卷同一使臣异写，收贡与宴赐合一。",
+    "keep_event": "2ae39bdc08f2:0",
+    "other_event": "2be042fb8f9f:0"
+  },
+  {
+    "keep": "9d192eff459b",
+    "other": "1db56cc901bc",
+    "reason": "同使臣马黑麻舍力班；补充玉石验收原文，初验数不替代最终复验。",
+    "keep_event": "9d192eff459b:0",
+    "other_event": "1db56cc901bc:0"
+  },
+  {
+    "keep": "9d192eff459b",
+    "other": "f1b568ba03bf",
+    "reason": "同一使团最后复验68斤与5932斤，明言从之；全批玉石共6000斤。",
+    "keep_event": "9d192eff459b:0",
+    "other_event": "f1b568ba03bf:0"
+  },
+  {
+    "keep": "d03ec465ce42",
+    "other": "5818074a3362",
+    "reason": "1822年预送翌年万寿使团与1823年万寿收贡；例贡为另一团但该条无具体品名。",
+    "keep_event": "d03ec465ce42:0",
+    "other_event": "5818074a3362:0"
+  },
+  {
+    "keep": "6a7d4ad1f8d0",
+    "other": "c2bb61c957d1",
+    "reason": "1827年暹罗谢敕宝使团起送，与1828年正月同项谢敕宝收贡。",
+    "keep_event": "6a7d4ad1f8d0:0",
+    "other_event": "c2bb61c957d1:0"
+  }
+]

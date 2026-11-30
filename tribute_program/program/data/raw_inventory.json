@@ -1,0 +1,164 @@
+[
+  {
+    "path": "github/明实录世宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "f6138f0fbb41fc65e98e4b9c8acab9c558055848597f68a5d3dcd18c9a3d533b",
+    "bytes": 15001553
+  },
+  {
+    "path": "github/明实录仁宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "f64d5a48d45ab76fda57cf8b92d6de45fa94b925af691f3ce2c419340d2b1a63",
+    "bytes": 262868
+  },
+  {
+    "path": "github/明实录光宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "e7b8d4821062ff3cad9783ec69ad897a0a0c33b1b6c5efc570aa74681cbd8fd8",
+    "bytes": 372232
+  },
+  {
+    "path": "github/明实录太宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "296fe647fa674acb44274d19814b7ffeca912039902ebee3268d70a1ed79eaa0",
+    "bytes": 1850611
+  },
+  {
+    "path": "github/明实录太祖实录.txt",
+    "provider": "GitHub",
+    "sha256": "0c5daa2273b6f3f2703788329cb27364aa3c7972b5c4b0c70782586ff795ad47",
+    "bytes": 3020696
+  },
+  {
+    "path": "github/明实录孝宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "631cfec04a75db8b7b31619decc7e83e917af066da7b6c82a009e096ed66ef10",
+    "bytes": 3657984
+  },
+  {
+    "path": "github/明实录宣宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "3cdd66b92f54304254ddc26b0eded2ac741aef879b5e757ed8f93c2831a94fc3",
+    "bytes": 2172164
+  },
+  {
+    "path": "github/明实录宪宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "b17afa39a18b4f4666956c83974d09c419a146fcca21acbcf6678cc38442fb95",
+    "bytes": 4199027
+  },
+  {
+    "path": "github/明实录崇祯实录.txt",
+    "provider": "GitHub",
+    "sha256": "b3ea043d91400fd5d64c0e3c5fc7fcd4d1868036d53cde28a66550a09b890524",
+    "bytes": 638360
+  },
+  {
+    "path": "github/明实录武宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "982ec1252cc435ea76739ad47b3ffba3c7b598db88fe1b5c7d5ac5ed05a8e6c0",
+    "bytes": 3109181
+  },
+  {
+    "path": "github/明实录熹宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "7462ba3e67c20f58fc572c8144a2aa7c2cc627c9b6b359bc034f779e41707cc5",
+    "bytes": 3782095
+  },
+  {
+    "path": "github/明实录神宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "5c62cef30ef2ec915d0c69b8cad2cf232987c95f741024f785a8e2ba0b540056",
+    "bytes": 9456994
+  },
+  {
+    "path": "github/明实录穆宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "13698612ebaa09c0ac489de3aded85cd445e116b42978770a9b9113cab3f3bd9",
+    "bytes": 1461053
+  },
+  {
+    "path": "github/明实录英宗实录.txt",
+    "provider": "GitHub",
+    "sha256": "6e87bf85bdfd9e69065a4609f787de7b8a5c11bd573a6790ee12715b39051be8",
+    "bytes": 6171435
+  },
+  {
+    "path": "github/清实录乾隆朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "d04e9559f720dfb9f8fe65c0bee9df38b07b83c335bc6d95b2b5c692e36c517e",
+    "bytes": 42893198
+  },
+  {
+    "path": "github/清实录光绪朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "7fb0117b6df026e1036e32fe49d7ba33a720439b716ef71279c88840d152feca",
+    "bytes": 14969934
+  },
+  {
+    "path": "github/清实录同治朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "9f96ebfe58b81e817e8698e4888e9e2a8817f6ee0311811960e84dac3922bb2e",
+    "bytes": 14094251
+  },
+  {
+    "path": "github/清实录咸丰朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "d4313df5c8f88b08b1335d93c515b4624e71dd2894506539e7d844e6be4b3510",
+    "bytes": 11363612
+  },
+  {
+    "path": "github/清实录嘉庆朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "3ff028504aa9763994115131307ff9c3ea4e2f0a246fa19018a4d7d138879175",
+    "bytes": 10528283
+  },
+  {
+    "path": "github/清实录宣统朝政纪.txt",
+    "provider": "GitHub",
+    "sha256": "f78913b390623d9de1868fc0eab67c8d6c43175c2e780429d0a4d966e3fd267e",
+    "bytes": 2398118
+  },
+  {
+    "path": "github/清实录康熙朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "f69441f60ecdc3330005aef408c66228ff2a7af6b2b38317e7b0de3a2b3ab5af",
+    "bytes": 7024311
+  },
+  {
+    "path": "github/清实录道光朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "bfb5283e14ee6ead9448c8632e18f3c6d6e066f33fc0a37c4af4ad4a96a6a992",
+    "bytes": 15770300
+  },
+  {
+    "path": "github/清实录雍正朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "c830bee44890dfb7aab68409c8cdd922e63edd366a5d4639bcf02f32fee92c77",
+    "bytes": 4178511
+  },
+  {
+    "path": "github/清实录顺治朝实录.txt",
+    "provider": "GitHub",
+    "sha256": "1517cb3f0e3b8aefc10bbd1c24e67cb67a9deeb028459c861826429018cd2eaf",
+    "bytes": 3125198
+  },
+  {
+    "path": "extra/清太祖武皇帝实录.txt",
+    "provider": "GitHub",
+    "sha256": "1829df8d9385b804f9f245e3a5d40bb4d24607e55b927832d908da06dbbb2d94",
+    "bytes": 180306
+  },
+  {
+    "path": "extra/清太祖高皇帝实录_康熙本_维基文库.txt",
+    "provider": "Wikisource archived transcription",
+    "sha256": "a7f06c134e1fed0f8955ab42762685dd22bf77f6483f0ca4597452f1f4c03c2b",
+    "bytes": 331934
+  },
+  {
+    "path": "qing_taizong_pages.json",
+    "provider": "Wikisource 65 fixed revisions",
+    "sha256": "75871fec1702bb3f271955f2adb819822c6b9ad09a359d7a6aa17ff48d458662",
+    "bytes": 2682222
+  }
+]

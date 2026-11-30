@@ -1,0 +1,26 @@
+[
+  {
+    "file": "明实录崇祯实录.txt",
+    "sha256": "b3ea043d91400fd5d64c0e3c5fc7fcd4d1868036d53cde28a66550a09b890524",
+    "bytes": 638360,
+    "full_text_keyword_hits": 304
+  },
+  {
+    "file": "清太祖高皇帝实录_康熙本_维基文库.txt",
+    "sha256": "a7f06c134e1fed0f8955ab42762685dd22bf77f6483f0ca4597452f1f4c03c2b",
+    "bytes": 331934,
+    "full_text_keyword_hits": 21
+  },
+  {
+    "file": "清太祖武皇帝实录.txt",
+    "sha256": "1829df8d9385b804f9f245e3a5d40bb4d24607e55b927832d908da06dbbb2d94",
+    "bytes": 180306,
+    "full_text_keyword_hits": 18
+  },
+  {
+    "file": "清实录宣统朝政纪.txt",
+    "sha256": "f78913b390623d9de1868fc0eab67c8d6c43175c2e780429d0a4d966e3fd267e",
+    "bytes": 2398118,
+    "full_text_keyword_hits": 165
+  }
+]

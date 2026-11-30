@@ -1,0 +1,18 @@
+{
+  "candidate_passages": 3442,
+  "included_passages": 1720,
+  "excluded_passages": 1722,
+  "event_rows": 1851,
+  "dynasties": {
+    "明": 1416,
+    "清": 435
+  },
+  "years": [
+    1369,
+    1891
+  ],
+  "countries": 61,
+  "rows_with_reported_quantity": 84,
+  "rows_all_quantities_unreported": 1767,
+  "identical_row_groups": 0
+}
