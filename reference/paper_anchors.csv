@@ -1,0 +1,22 @@
+dynasty,group,year,event,paper_posterior,paper_prior
+Ming,Korea,1403,Yongle policy,.980,.095
+Ming,Java,1403,Yongle policy,.666,.095
+Ming,Vietnam,1407,Ming occupation begins,.748,.093
+Ming,Vietnam,1427,Ming occupation ends,.830,.090
+Ming,Ryukyu,1433,Final Zheng He voyage,.161,.090
+Ming,Siam,1433,Final Zheng He voyage,.744,.090
+Ming,Java,1433,Final Zheng He voyage,.108,.090
+Ming,Champa,1471,Conquest of Vijaya,.124,.093
+Ming,Japan,1523,Ningbo incident,.164,.093
+Ming,Ryukyu,1567,Longqing opening,.123,.093
+Ming,Siam,1567,Longqing opening,.048,.093
+Ming,Korea,1592,Imjin War begins,.029,.096
+Ming,Ryukyu,1609,Satsuma invasion,.030,.047
+Qing,Ryukyu,1684,Qing maritime opening,.635,.098
+Qing,Siam,1684,Qing maritime opening,.058,.098
+Qing,Siam,1767,Fall of Ayutthaya,.221,.098
+Qing,Siam,1782,Chakri establishment,.743,.097
+Qing,Vietnam,1789,Qing–Vietnam conflict,.020,.096
+Qing,Vietnam,1802,Nguyen establishment,.023,.096
+Qing,Siam,1855,Bowring Treaty,.960,.102
+Qing,Siam,1781,Taksin embassy (post-fit),.751,.097

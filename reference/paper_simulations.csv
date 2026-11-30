@@ -1,0 +1,5 @@
+scenario,replicates,detections
+constant_poisson,120,0
+true_rate_decline,120,120
+recording_decline,120,120
+constant_overdispersed,120,11
